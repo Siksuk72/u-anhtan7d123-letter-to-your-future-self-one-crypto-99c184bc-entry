@@ -1,3 +1,4 @@
+# Prints a short letter to my future self about one crypto lesson: patience over force.
 """Letter to Your Future Self: One Crypto Lesson — make.fun entry.
 
 Writes one short letter to my own future self to /output/entry.txt, about
